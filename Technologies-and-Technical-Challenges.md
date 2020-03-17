@@ -14,7 +14,7 @@ Be able to create a UI for users to create custom a picture and edit the details
 #### Backend:
 Main challenge at the backend will be to create duplication information for non-relational mongoDB and be able to process the information as efficiently as possible and store it in the database.
 
-Tables to save:
+#### Tables to save:   
 User table  
 Image table  
 Friends table  
