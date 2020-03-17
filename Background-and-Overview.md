@@ -1,4 +1,4 @@
-====== Background and Overview ==========
+
 This project is about building a picture with words to go along with it, commonly known as “memes” and the main aspect of this project is to create a custom meme for the user.
 
 ### Background information on Meme Maker:
