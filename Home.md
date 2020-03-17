@@ -1,1 +1,1 @@
-Welcome to the mernproject wiki!
+Welcome to the mernproject - Meme Maker Wiki
