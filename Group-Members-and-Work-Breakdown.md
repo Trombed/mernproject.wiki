@@ -4,7 +4,7 @@
 ### Work Breakdown:
 
 #### Day 1
-Albert:
+Albert:    
 Eric: research on user editing images.  
 Jimmy: build skeleton React site    
 Iryna: backend user auth implementation   
