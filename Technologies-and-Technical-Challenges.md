@@ -17,7 +17,6 @@ Main challenge at the backend will be to create duplication information for non-
 #### Tables to save:   
 User table  
 Image table  
-Friends table  
 Comments table  
 Likes table    
 
