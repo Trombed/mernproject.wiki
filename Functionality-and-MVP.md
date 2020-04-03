@@ -7,9 +7,8 @@
 ### MVP: 
 
 * User Auth - user sign up, login in/out 
-* Users can create memes.
+* Users can create and delete memes.
 * Users are able to see memes created by other users.
-* Users can add other users as friends.
+* Users can see other memes pulled from API
 * Users can like and comment on other users' memes.
-* BONUS: adjust media for mobile use
 
