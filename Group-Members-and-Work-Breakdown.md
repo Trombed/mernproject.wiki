@@ -4,10 +4,10 @@
 ### Work Breakdown:
 
 #### Day 1
-Albert:   
+Albert:
 Eric: research on user editing images.  
 Jimmy: build skeleton React site    
-Iryna: backend user auth and friend list function implementation   
+Iryna: backend user auth implementation   
 
 #### Day 2
 Albert: flex    
